@@ -1,0 +1,45 @@
+# Trackpad Edge Gestures Configuration
+# Right-click the tray icon -> "Reload Config" after saving to apply changes live.
+
+[general]
+# Start with edge gestures enabled
+enabled = true
+# Ignore small corner regions so adjacent edges don't conflict (0.0 - 0.25)
+corner_deadzone = 0.06
+# Minimum slide distance along the edge before locking into gesture mode (0.005 - 0.10)
+activation_threshold = 0.018
+# Freeze mouse cursor while sliding along an edge
+suppress_cursor = true
+# Safety timeout (ms) to release cursor lock if no touchpad packets arrive
+safety_timeout_ms = 400
+# Show native Windows 11-style brightness OSD overlay when adjusting brightness
+brightness_osd = true
+
+[edges.right]
+enabled = true
+# Width of right edge zone (0.10 = rightmost 10% of trackpad)
+zone_size = 0.10
+# Actions: "volume", "brightness", "scrub", "virtual_desktop", "alt_tab", "scroll", "none"
+action = "volume"
+# Smaller step_size = more sensitive (0.025 ≈ 40 steps full height)
+step_size = 0.025
+# Slide up = increase; set true to invert
+invert = false
+
+[edges.left]
+enabled = true
+zone_size = 0.10
+action = "brightness"
+step_size = 0.03
+invert = false
+# Percentage change per brightness step (1 - 20)
+brightness_step = 5
+
+[edges.top]
+enabled = true
+zone_size = 0.12
+action = "scrub"
+step_size = 0.045
+invert = false
+# Scrub modes: "arrows" (Left/Right), "j_l" (YouTube 10s), "media_track", "hscroll"
+scrub_mode = "arrows"
